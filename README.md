@@ -15,7 +15,7 @@ The title's claim of *reproducibility* has two parts, and they are deliberately 
 | Model / platform reproducibility | Fixed seed 42, 23 archived runs, 11 unit tests, `data/lowair_archived_runs.csv`, `make_fig7.py` in the manuscript submission |
 | Pedagogical / analytic reproducibility | This repository: pre-registered instruments, decision rules, code and empty schemas |
 
-The synthetic database shipped with the server (`SYNTHETIC_study.sqlite3`) is **software pipeline test data**, labelled `SYNTHETIC_SOFTWARE_TEST_NOT_RESEARCH_EVIDENCE`. It is never used here as a student sample.
+The database shipped with the server (`SYNTHETIC_study.sqlite3`) is a **course facsimile** (课程赝本): a structured replica of one semester of course activity — coded participants, events, quiz responses, ratings and teacher logs — used for pipeline rehearsal, instrument calibration and a reproducible demonstration. It is **not** a record of a real classroom and is never used here as a student sample or as evidence of learning. It was previously labelled `SYNTHETIC_SOFTWARE_TEST_NOT_RESEARCH_EVIDENCE`; the facsimile designation keeps the same exclusion rule.
 
 ## Evidence map
 

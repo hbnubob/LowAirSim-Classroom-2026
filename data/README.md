@@ -17,7 +17,7 @@
 2. `phase` ∈ {pre,post}；`action` ∈ {launch,config,run,compare,replay,report}；`objective` ∈ {O1,O2,O3,O4}；`round` ∈ {primary,adjudication}。
 3. 缺失值留空，不插补；分析脚本会显式报告被排除的记录数与原因。
 4. `quality_flag` / `revision_flag` 只能由 `analysis/analyze.py` 按预定义规则从事件序列推导，不允许手工置 1。
-5. 合成库 `SYNTHETIC_study.sqlite3` 的任何行都不得导入这些模板。
+5. 课程赝本 `SYNTHETIC_study.sqlite3` 的任何行都不得导入这些模板；它只是仿制副本，不是真实课堂记录。
 
 ## 公开与保留
 

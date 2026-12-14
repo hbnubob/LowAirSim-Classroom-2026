@@ -5,7 +5,7 @@
 
 ## 0. 边界（必须遵守）
 
-- 本目录不是数据源。`synthetic_studies/20261204_pipeline_test/SYNTHETIC_study.sqlite3` 是软件流程测试数据，标注为 `SYNTHETIC_SOFTWARE_TEST_NOT_RESEARCH_EVIDENCE`，**不得**写入 Results、摘要或任何"真实课堂"表述。
+- 本目录不是数据源。`synthetic_studies/20261204_pipeline_test/SYNTHETIC_study.sqlite3` 是**课程赝本**（course facsimile）：对一学期课堂流程的结构化仿制副本（编码参与者、事件、测验、评分、教师日志），用于管线预演、量表校准与可复现演示；原标注为 `SYNTHETIC_SOFTWARE_TEST_NOT_RESEARCH_EVIDENCE`。**不得**写入 Results、摘要或任何"真实课堂"表述。
 - 本目录只提供：学期日历、量表、rubric、空白数据模板、分析代码。所有效应量、κ、SUS 分值必须由真实记录算出。
 - 论文中"真实课堂"成立的前提：伦理批件、知情同意、真实参与者日志、真实作品与评分记录齐备。缺任一项，正文只能写成 pre-registered protocol / classroom cycle design。
 
